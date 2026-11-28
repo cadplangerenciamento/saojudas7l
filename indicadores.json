@@ -1,25 +1,25 @@
 {
   "instituicao": "Santuário São Judas Tadeu",
   "cidade": "Sete Lagoas/MG",
-  "atualizado_em": "2026-11-25T07:45:23",
+  "atualizado_em": "2026-11-28T16:14:12",
   "indicadores": {
-    "total_contratado": 42850,
+    "total_contratado": 43100,
     "total_faturado": 13590,
-    "saldo_a_faturar": 29260,
-    "percentual_faturado": 0.31715285880980165,
+    "saldo_a_faturar": 29510,
+    "percentual_faturado": 0.31531322505800463,
     "total_pago": 12090,
     "saldo_a_pagar": 1500,
-    "total_a_vencer": 1500,
-    "total_vencido": 0,
+    "total_a_vencer": 0,
+    "total_vencido": 1500,
     "notas_fiscais": 3,
     "percentual_pago": 0.8896247240618101,
-    "contratos": 4,
+    "contratos": 5,
     "fornecedores": 4,
     "centros_custo_ativos": 3,
     "atividades_contratadas": 3,
-    "proximos_7_dias": 1500,
-    "proximos_15_dias": 1500,
-    "proximos_30_dias": 1500
+    "proximos_7_dias": 0,
+    "proximos_15_dias": 0,
+    "proximos_30_dias": 0
   },
   "centros_custo": [
     {
@@ -55,12 +55,22 @@
     {
       "codigo": "CC-004",
       "nome": "MANUTENÇÃO PREVENTIVA",
-      "valor_contratado": 450,
+      "valor_contratado": 700,
       "valor_faturado": 0,
-      "saldo_a_faturar": 450,
+      "saldo_a_faturar": 700,
       "percentual_faturado": 0,
-      "quantidade_contratos": 1,
+      "quantidade_contratos": 2,
       "ativo": true
+    },
+    {
+      "codigo": "CC-005",
+      "nome": "MANUTENÇÃO CORRETIVA",
+      "valor_contratado": 0,
+      "valor_faturado": 0,
+      "saldo_a_faturar": 0,
+      "percentual_faturado": 0,
+      "quantidade_contratos": 0,
+      "ativo": false
     }
   ],
   "atividades": [
@@ -346,10 +356,10 @@
     {
       "codigo": "AT-026",
       "nome": "INSTALAÇÕES ELÉTRICAS",
-      "valor_contratado": 450,
+      "valor_contratado": 700,
       "valor_faturado": 0,
-      "saldo_a_faturar": 450,
-      "quantidade_contratos": 1,
+      "saldo_a_faturar": 700,
+      "quantidade_contratos": 2,
       "centros_custo": [
         "MANUTENÇÃO PREVENTIVA"
       ],
@@ -662,6 +672,19 @@
       "saldo_a_faturar": 450,
       "saldo_a_pagar": 0,
       "percentual_faturado": 0.0
+    },
+    {
+      "processo": "SSJT-MC-005-2026",
+      "empresa": "HIDRO VOLTS SOLUCOES ELETRICAS E HIDRAULICAS",
+      "servico": "TROCA DO DISJUNTOR DO PADRÃO DE ENTRADA - 3X60A",
+      "centro_custo": "MANUTENÇÃO PREVENTIVA",
+      "atividade": "INSTALAÇÕES ELÉTRICAS",
+      "valor_contratado": 250,
+      "valor_faturado": 0,
+      "valor_pago": 0,
+      "saldo_a_faturar": 250,
+      "saldo_a_pagar": 0,
+      "percentual_faturado": 0.0
     }
   ],
   "notas_fiscais": [
@@ -701,7 +724,7 @@
       "valor": 1500,
       "vencimento": "2026-11-24",
       "situacao": "Pendente",
-      "data_pagamento": null,
+      "data_pagamento": "2026-11-24",
       "pago": false
     }
   ]
